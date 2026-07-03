@@ -80,16 +80,7 @@ Pull requests will be accepted based on the following:
 1. If the section have too much details, please add a linking detail template file in a detail folder. e.g.: `/new-section/detail/example.md/`
 1. If your are submitting a module, please attach screenshot to the repo. 
 
-## Want to know more :sunglasses:
 
-> Perfex CRM Free Libraries is not affiliated with Perfex CRM. This is a open-source project maintained by the community for the community.
-
-- If you want to know a little more about this project, you can visit the following [link](https://twitter.com/luismatosluna).
-- Ask direcltly in our [facebook](https://www.facebook.com/groups/154979905023827/) group(EN).
-
-<p>
-    <a href="mailto:info@malla.agency" rel="nofollow"><img src="https://github.com/mallaagency/static-site/raw/main/support.png" alt="Malla Agency" /></a>
-</p>
 
 
 ## Acknowledgements :muscle:
