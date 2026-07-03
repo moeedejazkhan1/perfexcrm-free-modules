@@ -1,5 +1,5 @@
 # Perfex CRM Free Libraries :book:
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/xamarinuniverse/XamarinUniversalLibrary/pull/new/master) [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg?style=flat-square)](https://github.com/xamarinuniverse/XamarinUniversalLibrary/graphs/commit-activity) [![Open Source Love png1](https://badges.frapsoft.com/os/v1/open-source.png?v=103)](#want-to-contribute-pencil2) [![licence](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/xamarinuniverse/XamarinUniversalLibrary/blob/master/.github/LICENSE.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/xamarinuniverse/XamarinUniversalLibrary/pull/new/master) [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg?style=flat-square)](https://github.com/xamarinuniverse/XamarinUniversalLibrary/graphs/commit-activity) [![Open Source Love png1](https://badges.frapsoft.com/os/v1/open-source.png?v=103)](#want-to-contribute-pencil2)
 
 Hi! Welcome to Perfex CRM Free Libraries!
 
@@ -91,14 +91,6 @@ Pull requests will be accepted based on the following:
     <a href="mailto:info@malla.agency" rel="nofollow"><img src="https://github.com/mallaagency/static-site/raw/main/support.png" alt="Malla Agency" /></a>
 </p>
 
-### Follow us:
-<p>
-    <a href="https://codecanyon.net/user/mallaagency/follow"><img src="https://github.com/mallaagency/static-site/raw/main/envato.png" alt="Stay In Contact with Perfex CRM" /></a>
-    <a href="https://www.facebook.com/mallaagencyrd/" rel="nofollow"><img src="https://github.com/mallaagency/static-site/raw/main/facebook.png" alt="Stay In Contact with Perfex CRM" /></a>
-    <a href="https://www.instagram.com/mallaagencyRD/" rel="nofollow"><img src="https://github.com/mallaagency/static-site/raw/main/instagram.png" alt="Stay In Contact with Perfex CRM" /></a> 
-    <a href="https://twitter.com/mallaagencyrd" rel="nofollow"><img src="https://github.com/mallaagency/static-site/raw/main/twitter.png" alt="Stay In Contact with Perfex CRM" /></a>
-    <a href="https://www.linkedin.com/company/mallaagencyrd" rel="nofollow"><img src="https://github.com/mallaagency/static-site/raw/main/linkedin.png" alt="Stay In Contact with Perfex CRM" /></a>
-</p>
 
 ## Acknowledgements :muscle:
 
